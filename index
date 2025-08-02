@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio 3 - Operações Matemáticas</title>
+</head>
+<body>
+  <h1>Calculadora Simples</h1>
+  <input type="number" id="num1" placeholder="Número 1">
+  <input type="number" id="num2" placeholder="Número 2">
+  <button onclick="calcular()">Calcular</button>
+  <p id="resultado"></p>
+
+  <script>
+    function calcular() {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      document.getElementById("resultado").innerHTML = `
+        Soma: ${n1 + n2}<br>
+        Diferença: ${n1 - n2}<br>
+        Multiplicação: ${n1 * n2}<br>
+        Divisão: ${n1 / n2}<br>
+        Resto: ${n1 % n2}
+      `;
+    }
+  </script>
+</body>
+</html>
